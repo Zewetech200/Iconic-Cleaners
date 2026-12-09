@@ -4,105 +4,157 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="Learn about Iconic Cleaning Services LTD - Our mission, team, and commitment to excellence in Ndola, Zambia.">
-    <title>About Us - Iconic Cleaning Services LTD</title>
+    <title>About Us | Iconic Cleaning Services LTD</title>
     <link rel="stylesheet" href="./css/styles.css">
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
 </head>
 <body>
     <nav class="navbar">
-        <div class="logo">Iconic Cleaning Services LTD</div>
-        <ul class="nav-links">
-            <li><a href="index.html">Home</a></li>
-            <li><a href="about.html">About</a></li>
-            <li><a href="services.html">Services</a></li>
-            <li><a href="gallery.html">Gallery</a></li>
-            <li><a href="contact.html">Contact</a></li>
-        </ul>
-        <div class="burger">
-            <span></span>
-            <span></span>
-            <span></span>
+        <div class="nav-container">
+            <a href="index.html" class="logo">
+                <span class="logo-icon"><i class="fas fa-sparkles"></i></span>
+                <span>Iconic Cleaning</span>
+            </a>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html" class="active">About</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
+                <li><a href="contact.html" class="nav-cta">Get a Quote</a></li>
+            </ul>
+            <button class="burger" aria-label="Toggle navigation">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
         </div>
     </nav>
 
-    <section class="hero about-hero">
-        <div class="hero-content">
-            <h1 class="hero-title">About Us</h1>
-            <p class="hero-subtitle">Discover the story behind Iconic Cleaning Services LTD and our dedication to transforming spaces in Zambia.</p>
+    <section class="page-hero">
+        <div class="container">
+            <h1>About Iconic Cleaning</h1>
+            <p>Discover our story, our values, and the dedicated team transforming spaces across Zambia since 2020.</p>
         </div>
     </section>
 
-    <section class="services-preview about-cards">
-        <div class="service-cards">
-            <div class="service-card">
-                <i class="fas fa-search"></i>
-                <h3>We'll Find the Perfect Solution</h3>
-                <p>We help you discover the ideal cleaning and maintenance services tailored to your needs in Ndola and beyond.</p>
-            </div>
-            <div class="service-card">
-                <i class="fas fa-dollar-sign"></i>
-                <h3>We Work Within Your Budget</h3>
-                <p>Offering affordable and flexible pricing to ensure you get the best value for your cleaning services.</p>
-            </div>
-            <div class="service-card">
-                <i class="fas fa-list"></i>
-                <h3>Partner With Us Risk-Free</h3>
-                <p>Collaborate with us for a hassle-free experience with our guaranteed satisfaction policy.</p>
+    <section class="section">
+        <div class="container">
+            <div class="grid-3">
+                <div class="card reveal">
+                    <div class="card-icon"><i class="fas fa-search"></i></div>
+                    <h3>Tailored Solutions</h3>
+                    <p>We help you discover the ideal cleaning and maintenance plan tailored to your home or business in Ndola and beyond.</p>
+                </div>
+                <div class="card reveal">
+                    <div class="card-icon"><i class="fas fa-wallet"></i></div>
+                    <h3>Transparent Pricing</h3>
+                    <p>Affordable, flexible pricing with zero hidden fees—ensuring you receive the best value for every Kwacha spent.</p>
+                </div>
+                <div class="card reveal">
+                    <div class="card-icon"><i class="fas fa-shield-alt"></i></div>
+                    <h3>Risk-Free Guarantee</h3>
+                    <p>Partner with us for a hassle-free experience backed by our 100% satisfaction guarantee.</p>
+                </div>
             </div>
         </div>
     </section>
 
-    <section class="about-story">
-        <h2 class="story">Our Story</h2>
-        <p>The conviction in our mission came after being in the cleaning industry for two decades as shoppers and service providers. Then, Iconic Cleaning Services LTD was born out of necessity. Fraud, high fees, slow service delivery, and lack of customer trust represent a small sample of the industry's persisting problems.</p>
-        <p>At Iconic, we understand that such problems cannot be solved without new disruptive approaches. Thus, we use innovative techniques to simplify and enhance cleaning services for everyday needs across Zambia.</p>
+    <section class="section section-white">
+        <div class="container">
+            <div class="story-box reveal">
+                <span class="section-tag">Our Story</span>
+                <h2>Built on Trust &amp; Excellence</h2>
+                <p>The conviction in our mission came after two decades of experience in the cleaning industry as both clients and service providers. Iconic Cleaning Services LTD was born out of necessity—to solve persistent industry challenges like hidden fees, slow delivery, and inconsistent quality.</p>
+                <p>At Iconic, we combine modern, eco-friendly techniques with a trained, reliable team to simplify and elevate cleaning, maintenance, and landscaping services for everyday needs across Zambia.</p>
+            </div>
+        </div>
     </section>
 
-    <section class="testimonials about-agents">
-        <h2>Expert Agents</h2>
-        <div class="testimonial-cards">
-            <div class="testimonial-card">
-                <img src="./img/Banda.jpg" alt="Peter Banda" class="testimonial-image">
-                <div class="testimonial-content">
+    <section class="section">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-tag">Leadership &amp; Specialists</span>
+                <h2>Meet Our Expert Team</h2>
+                <p>Experienced professionals dedicated to delivering spotless results every time.</p>
+            </div>
+            <div class="grid-3">
+                <div class="testimonial-card reveal" style="text-align: center;">
+                    <img src="./img/Banda.jpg" alt="Peter Banda" class="testimonial-avatar" style="width: 96px; height: 96px; margin: 0 auto 16px;">
                     <h3>Peter Banda</h3>
-                    <p class="testimonial-title">Cleaning Specialist</p>
+                    <p style="color: var(--primary); font-weight: 600; font-size: 0.9rem;">Cleaning Specialist</p>
                 </div>
-            </div>
-            <div class="testimonial-card">
-                <img src="./img/Mumba.jpg" alt="Caleb Mumba" class="testimonial-image">
-                <div class="testimonial-content">
+                <div class="testimonial-card reveal" style="text-align: center;">
+                    <img src="./img/Mumba.jpg" alt="Caleb Mumba" class="testimonial-avatar" style="width: 96px; height: 96px; margin: 0 auto 16px;">
                     <h3>Caleb Mumba</h3>
-                    <p class="testimonial-title">Maintenance Expert</p>
+                    <p style="color: var(--primary); font-weight: 600; font-size: 0.9rem;">Maintenance Expert</p>
                 </div>
-            </div>
-            <div class="testimonial-card">
-                <img src="./img/Siwale.jpg" alt="Zewelanji Siwale" class="testimonial-image">
-                <div class="testimonial-content">
+                <div class="testimonial-card reveal" style="text-align: center;">
+                    <img src="./img/Siwale.jpg" alt="Zewelanji Siwale" class="testimonial-avatar" style="width: 96px; height: 96px; margin: 0 auto 16px;">
                     <h3>Zewelanji Siwale</h3>
-                    <p class="testimonial-title">Landscaping Lead</p>
+                    <p style="color: var(--primary); font-weight: 600; font-size: 0.9rem;">Landscaping Lead</p>
                 </div>
             </div>
         </div>
     </section>
 
-    <section class="contact-cta">
-        <h2>Start Your Cleaning Journey Today</h2>
-        <p>Explore our services and get a free quote to transform your space.</p>
-        <a href="contact.html" class="cta-btn">Contact Us Now</a>
+    <section class="section section-white" style="padding-top: 20px;">
+        <div class="container">
+            <div class="cta-banner reveal">
+                <h2>Start Your Cleaning Journey Today</h2>
+                <p>Explore our services or request a free quote to transform your space.</p>
+                <a href="contact.html" class="btn btn-secondary">Contact Us Now <i class="fas fa-arrow-right"></i></a>
+            </div>
+        </div>
     </section>
 
     <footer>
-        <p>© 2025 Iconic Cleaning Services LTD. Proudly serving Zambia.</p>
-        <div class="footer-links">
-            <a href="index.html">Home</a> | <a href="about.html">About</a> | <a href="services.html">Services</a> | <a href="gallery.html">Gallery</a> | <a href="contact.html">Contact</a>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <div class="logo" style="color: #fff;">
+                        <span class="logo-icon"><i class="fas fa-sparkles"></i></span>
+                        <span>Iconic Cleaning Services LTD</span>
+                    </div>
+                    <p>Transforming homes and commercial spaces across Zambia with trusted cleaning, maintenance, and landscaping since 2020.</p>
+                </div>
+                <div>
+                    <h4>Quick Links</h4>
+                    <ul class="footer-list">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="services.html">Services</a></li>
+                        <li><a href="gallery.html">Gallery</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4>Services</h4>
+                    <ul class="footer-list">
+                        <li><a href="services.html#furniture">Furniture Cleaning</a></li>
+                        <li><a href="services.html#maintenance">Property Maintenance</a></li>
+                        <li><a href="services.html#landscaping">Landscaping</a></li>
+                        <li><a href="services.html#house">House Cleaning</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4>Contact</h4>
+                    <ul class="footer-list">
+                        <li><i class="fas fa-map-marker-alt" style="margin-right:8px; color:#38bdf8;"></i> Ndola, Zambia</li>
+                        <li><i class="fas fa-phone" style="margin-right:8px; color:#38bdf8;"></i> <a href="tel:+260971234567">+260 97 123 4567</a></li>
+                        <li><i class="fas fa-envelope" style="margin-right:8px; color:#38bdf8;"></i> <a href="mailto:info@iconiccleaning.com">info@iconiccleaning.com</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                &copy; 2025 Iconic Cleaning Services LTD. Proudly serving Zambia.
+            </div>
         </div>
     </footer>
 
-    <a href="https://wa.me/260971234567" class="whatsapp-chat" target="_blank">
+    <a href="https://wa.me/260971234567" class="whatsapp-chat" target="_blank" aria-label="Chat on WhatsApp">
         <i class="fab fa-whatsapp"></i>
     </a>
 
-    <script src="script.js"></script>
+    <script src="./js/script.js"></script>
 </body>
 </html>

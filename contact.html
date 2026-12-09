@@ -4,65 +4,160 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="Contact Iconic Cleaning Services LTD for a free quote or to schedule services in Ndola, Zambia.">
-    <title>Contact Us - Iconic Cleaning Services LTD</title>
+    <title>Contact Us | Iconic Cleaning Services LTD</title>
     <link rel="stylesheet" href="./css/styles.css">
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
 </head>
 <body>
     <nav class="navbar">
-        <div class="logo">Iconic Cleaning Services LTD</div>
-        <ul class="nav-links">
-            <li><a href="index.html">Home</a></li>
-            <li><a href="about.html">About</a></li>
-            <li><a href="services.html">Services</a></li>
-            <li><a href="gallery.html">Gallery</a></li>
-            <li><a href="contact.html">Contact</a></li>
-        </ul>
-        <div class="burger">
-            <span></span>
-            <span></span>
-            <span></span>
+        <div class="nav-container">
+            <a href="index.html" class="logo">
+                <span class="logo-icon"><i class="fas fa-sparkles"></i></span>
+                <span>Iconic Cleaning</span>
+            </a>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
+                <li><a href="contact.html" class="nav-cta active">Get a Quote</a></li>
+            </ul>
+            <button class="burger" aria-label="Toggle navigation">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
         </div>
     </nav>
 
-    <section class="hero contact-hero">
-        <div class="hero-content">
-            <h1 class="hero-title">Contact Us</h1>
-            <p class="hero-subtitle">Get in touch for a free quote or to schedule our services.</p>
+    <section class="page-hero">
+        <div class="container">
+            <h1>Contact Us</h1>
+            <p>Get in touch for a free quote or to schedule our cleaning and maintenance services.</p>
         </div>
     </section>
 
-    <section class="contact-content">
-        <div class="contact-info">
-            <h2>Contact Information</h2>
-            <p><i class="fas fa-map-marker-alt"></i> Ndola, Zambia</p>
-            <p><i class="fas fa-phone"></i> <a href="tel:+260971234567" class="contact-link">+260 97 123 4567</a></p>
-            <p><i class="fas fa-envelope"></i> <a href="mailto:info@iconiccleaning.com" class="contact-link">info@iconiccleaning.com</a></p>
-        </div>
-        <div class="contact-form">
-            <h2>Send Us a Message</h2>
-            <form action="https://formspree.io/f/your-form-id" method="POST">
-                <input type="text" name="name" placeholder="Your Name" required>
-                <input type="email" name="email" placeholder="Your Email" required>
-                <textarea name="message" placeholder="Your Message" required></textarea>
-                <button type="submit" class="cta-btn">Submit</button>
-            </form>
-            <p>*Note: This form uses Formspree for submission. Replace 'your-form-id' with your actual Formspree ID.</p>
+    <section class="section">
+        <div class="container">
+            <div class="contact-grid">
+                <div class="contact-info-card reveal">
+                    <h2>Get in Touch</h2>
+                    <p>We're ready to help transform your home or commercial space in Ndola and across Zambia.</p>
+
+                    <div class="contact-detail">
+                        <div class="contact-detail-icon"><i class="fas fa-map-marker-alt"></i></div>
+                        <div>
+                            <strong style="display:block;">Location</strong>
+                            <span style="color:#cbd5e1;">Ndola, Zambia</span>
+                        </div>
+                    </div>
+
+                    <div class="contact-detail">
+                        <div class="contact-detail-icon"><i class="fas fa-phone"></i></div>
+                        <div>
+                            <strong style="display:block;">Phone</strong>
+                            <a href="tel:+260971234567" style="color:#cbd5e1;">+260 97 123 4567</a>
+                        </div>
+                    </div>
+
+                    <div class="contact-detail">
+                        <div class="contact-detail-icon"><i class="fas fa-envelope"></i></div>
+                        <div>
+                            <strong style="display:block;">Email</strong>
+                            <a href="mailto:info@iconiccleaning.com" style="color:#cbd5e1;">info@iconiccleaning.com</a>
+                        </div>
+                    </div>
+
+                    <div class="contact-detail">
+                        <div class="contact-detail-icon"><i class="fas fa-clock"></i></div>
+                        <div>
+                            <strong style="display:block;">Business Hours</strong>
+                            <span style="color:#cbd5e1;">Mon – Sat: 07:30 AM – 06:00 PM</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="contact-form-card reveal">
+                    <h2 style="margin-bottom: 8px;">Request a Free Quote</h2>
+                    <p style="color: var(--slate-600); margin-bottom: 24px;">Fill out the form below and our team will respond promptly.</p>
+                    <form action="https://formspree.io/f/your-form-id" method="POST">
+                        <div class="form-group">
+                            <label for="name">Full Name</label>
+                            <input type="text" id="name" name="name" placeholder="e.g. Peter Banda" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email Address</label>
+                            <input type="email" id="email" name="email" placeholder="you@example.com" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="service">Service Needed</label>
+                            <select id="service" name="service">
+                                <option value="House Cleaning">House Cleaning</option>
+                                <option value="Furniture Cleaning">Furniture Cleaning</option>
+                                <option value="Property Maintenance">Property Maintenance</option>
+                                <option value="Landscaping">Landscaping</option>
+                                <option value="Custom Package">Custom Package</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Message</label>
+                            <textarea id="message" name="message" placeholder="Tell us about your space, location, and preferred date..." required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary" style="width: 100%;">Send Message <i class="fas fa-paper-plane"></i></button>
+                    </form>
+                </div>
+            </div>
         </div>
     </section>
 
     <footer>
-        <p>© 2025 Iconic Cleaning Services LTD. Proudly serving Zambia.</p>
-        <div class="footer-links">
-            <a href="index.html">Home</a> | <a href="about.html">About</a> | <a href="services.html">Services</a> | <a href="gallery.html">Gallery</a> | <a href="contact.html">Contact</a>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <div class="logo" style="color: #fff;">
+                        <span class="logo-icon"><i class="fas fa-sparkles"></i></span>
+                        <span>Iconic Cleaning Services LTD</span>
+                    </div>
+                    <p>Transforming homes and commercial spaces across Zambia with trusted cleaning, maintenance, and landscaping since 2020.</p>
+                </div>
+                <div>
+                    <h4>Quick Links</h4>
+                    <ul class="footer-list">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="services.html">Services</a></li>
+                        <li><a href="gallery.html">Gallery</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4>Services</h4>
+                    <ul class="footer-list">
+                        <li><a href="services.html#furniture">Furniture Cleaning</a></li>
+                        <li><a href="services.html#maintenance">Property Maintenance</a></li>
+                        <li><a href="services.html#landscaping">Landscaping</a></li>
+                        <li><a href="services.html#house">House Cleaning</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4>Contact</h4>
+                    <ul class="footer-list">
+                        <li><i class="fas fa-map-marker-alt" style="margin-right:8px; color:#38bdf8;"></i> Ndola, Zambia</li>
+                        <li><i class="fas fa-phone" style="margin-right:8px; color:#38bdf8;"></i> <a href="tel:+260971234567">+260 97 123 4567</a></li>
+                        <li><i class="fas fa-envelope" style="margin-right:8px; color:#38bdf8;"></i> <a href="mailto:info@iconiccleaning.com">info@iconiccleaning.com</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                &copy; 2025 Iconic Cleaning Services LTD. Proudly serving Zambia.
+            </div>
         </div>
     </footer>
 
-    <a href="https://wa.me/260971234567" class="whatsapp-chat" target="_blank">
+    <a href="https://wa.me/260971234567" class="whatsapp-chat" target="_blank" aria-label="Chat on WhatsApp">
         <i class="fab fa-whatsapp"></i>
     </a>
 
-    <script src="script.js"></script>
+    <script src="./js/script.js"></script>
 </body>
 </html>

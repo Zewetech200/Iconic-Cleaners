@@ -3,59 +3,133 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="View the gallery of Iconic Cleaning Services LTD - Before and after photos of our cleaning and landscaping projects in Ndola, Zambia.">
-    <title>Gallery - Iconic Cleaning Services LTD</title>
+    <meta name="description" content="View the gallery of Iconic Cleaning Services LTD - Our cleaning, maintenance, and landscaping projects in Ndola, Zambia.">
+    <title>Gallery | Iconic Cleaning Services LTD</title>
     <link rel="stylesheet" href="./css/styles.css">
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
 </head>
 <body>
     <nav class="navbar">
-        <div class="logo">Iconic Cleaning Services LTD</div>
-        <ul class="nav-links">
-            <li><a href="index.html">Home</a></li>
-            <li><a href="about.html">About</a></li>
-            <li><a href="services.html">Services</a></li>
-            <li><a href="gallery.html">Gallery</a></li>
-            <li><a href="contact.html">Contact</a></li>
-        </ul>
-        <div class="burger">
-            <span></span>
-            <span></span>
-            <span></span>
+        <div class="nav-container">
+            <a href="index.html" class="logo">
+                <span class="logo-icon"><i class="fas fa-sparkles"></i></span>
+                <span>Iconic Cleaning</span>
+            </a>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="gallery.html" class="active">Gallery</a></li>
+                <li><a href="contact.html" class="nav-cta">Get a Quote</a></li>
+            </ul>
+            <button class="burger" aria-label="Toggle navigation">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
         </div>
     </nav>
 
-    <section class="hero gallery-hero">
-        <div class="hero-content">
-            <h1 class="hero-title">Our Gallery</h1>
-            <p class="hero-subtitle">See the transformation of spaces with our expert services.</p>
+    <section class="page-hero">
+        <div class="container">
+            <h1>Our Work Gallery</h1>
+            <p>See the transformation of homes, offices, and outdoor spaces across Zambia.</p>
         </div>
     </section>
 
-    <section class="gallery-content">
-        <div class="gallery-item"><img src="./img/Clean.jpg" alt="Cleaning Project"></div>
-        <div class="gallery-item"><img src="./img/Clean.jpg" alt="Maintenance Project"></div>
-        <div class="gallery-item"><img src="./img/Clean.jpg" alt="Landscaping Project"></div>
-        <div class="gallery-item"><img src="./img/Clean.jpg" alt="House Cleaning"></div>
+    <section class="section">
+        <div class="container">
+            <div class="gallery-filters">
+                <button class="filter-btn active" data-filter="all">All Projects</button>
+                <button class="filter-btn" data-filter="cleaning">Cleaning</button>
+                <button class="filter-btn" data-filter="maintenance">Maintenance</button>
+                <button class="filter-btn" data-filter="landscaping">Landscaping</button>
+            </div>
+
+            <div class="gallery-grid">
+                <div class="gallery-item reveal" data-category="cleaning">
+                    <img src="./img/Clean.jpg" alt="Residential Deep Cleaning Project">
+                    <div class="gallery-overlay"><span>Residential Deep Cleaning</span></div>
+                </div>
+                <div class="gallery-item reveal" data-category="maintenance">
+                    <img src="./img/Clean.jpg" alt="Property Maintenance Project">
+                    <div class="gallery-overlay"><span>Property Maintenance</span></div>
+                </div>
+                <div class="gallery-item reveal" data-category="landscaping">
+                    <img src="./img/Clean.jpg" alt="Outdoor Landscaping Project">
+                    <div class="gallery-overlay"><span>Outdoor Landscaping</span></div>
+                </div>
+                <div class="gallery-item reveal" data-category="cleaning">
+                    <img src="./img/Clean.jpg" alt="Furniture &amp; Upholstery Care">
+                    <div class="gallery-overlay"><span>Furniture &amp; Upholstery Care</span></div>
+                </div>
+            </div>
+        </div>
     </section>
 
-    <section class="contact-cta">
-        <h2>See More Projects</h2>
-        <p><a href="contact.html" class="cta-btn">Contact Us</a></p>
+    <div class="lightbox" id="lightbox">
+        <button class="lightbox-close" id="lightbox-close" aria-label="Close lightbox">&times;</button>
+        <img src="" alt="" id="lightbox-img">
+    </div>
+
+    <section class="section section-white" style="padding-top: 20px;">
+        <div class="container">
+            <div class="cta-banner reveal">
+                <h2>Want Results Like These?</h2>
+                <p>Book our team for your home or business today.</p>
+                <a href="contact.html" class="btn btn-secondary">Schedule a Service <i class="fas fa-arrow-right"></i></a>
+            </div>
+        </div>
     </section>
 
     <footer>
-        <p>© 2025 Iconic Cleaning Services LTD. Proudly serving Zambia.</p>
-        <div class="footer-links">
-            <a href="index.html">Home</a> | <a href="about.html">About</a> | <a href="services.html">Services</a> | <a href="gallery.html">Gallery</a> | <a href="contact.html">Contact</a>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <div class="logo" style="color: #fff;">
+                        <span class="logo-icon"><i class="fas fa-sparkles"></i></span>
+                        <span>Iconic Cleaning Services LTD</span>
+                    </div>
+                    <p>Transforming homes and commercial spaces across Zambia with trusted cleaning, maintenance, and landscaping since 2020.</p>
+                </div>
+                <div>
+                    <h4>Quick Links</h4>
+                    <ul class="footer-list">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="services.html">Services</a></li>
+                        <li><a href="gallery.html">Gallery</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4>Services</h4>
+                    <ul class="footer-list">
+                        <li><a href="services.html#furniture">Furniture Cleaning</a></li>
+                        <li><a href="services.html#maintenance">Property Maintenance</a></li>
+                        <li><a href="services.html#landscaping">Landscaping</a></li>
+                        <li><a href="services.html#house">House Cleaning</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4>Contact</h4>
+                    <ul class="footer-list">
+                        <li><i class="fas fa-map-marker-alt" style="margin-right:8px; color:#38bdf8;"></i> Ndola, Zambia</li>
+                        <li><i class="fas fa-phone" style="margin-right:8px; color:#38bdf8;"></i> <a href="tel:+260971234567">+260 97 123 4567</a></li>
+                        <li><i class="fas fa-envelope" style="margin-right:8px; color:#38bdf8;"></i> <a href="mailto:info@iconiccleaning.com">info@iconiccleaning.com</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                &copy; 2025 Iconic Cleaning Services LTD. Proudly serving Zambia.
+            </div>
         </div>
     </footer>
 
-    <a href="https://wa.me/260971234567" class="whatsapp-chat" target="_blank">
+    <a href="https://wa.me/260971234567" class="whatsapp-chat" target="_blank" aria-label="Chat on WhatsApp">
         <i class="fab fa-whatsapp"></i>
     </a>
 
-    <script src="script.js"></script>
+    <script src="./js/script.js"></script>
 </body>
 </html>

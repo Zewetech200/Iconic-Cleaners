@@ -4,120 +4,211 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="Iconic Cleaning Services LTD - Expert cleaning, maintenance, landscaping, and house services in Ndola, Zambia. Serving since 2020.">
-    <title>Iconic Cleaning Services LTD</title>
+    <title>Iconic Cleaning Services LTD | Ndola, Zambia</title>
     <link rel="stylesheet" href="./css/styles.css">
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
 </head>
 <body>
     <nav class="navbar">
-        <div class="logo">Iconic Cleaning Services LTD</div>
-        <ul class="nav-links">
-            <li><a href="index.html">Home</a></li>
-            <li><a href="about.html">About</a></li>
-            <li><a href="services.html">Services</a></li>
-            <li><a href="gallery.html">Gallery</a></li>
-            <li><a href="contact.html">Contact</a></li>
-        </ul>
-        <div class="burger">
-            <span></span>
-            <span></span>
-            <span></span>
+        <div class="nav-container">
+            <a href="index.html" class="logo">
+                <span class="logo-icon"><i class="fas fa-sparkles"></i></span>
+                <span>Iconic Cleaning</span>
+            </a>
+            <ul class="nav-links">
+                <li><a href="index.html" class="active">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
+                <li><a href="contact.html" class="nav-cta">Get a Quote</a></li>
+            </ul>
+            <button class="burger" aria-label="Toggle navigation">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
         </div>
     </nav>
 
     <section class="hero">
-        <div class="hero-content">
-            <h1 class="hero-title">Welcome to Iconic Cleaning Services</h1>
-            <p class="hero-subtitle">Transforming homes and spaces across Zambia with expert cleaning, maintenance, landscaping, and house services. Serving Ndola and beyond since 2020.</p>
-            <a href="contact.html" class="cta-btn">Contact us</a>
-        </div>
-        <div class="hero-image">
-            <img src="./img/Clean.jpg" alt="Cleaning Service">
-        </div>
-    </section>
-
-    <section class="services-preview">
-        <h2>Our Services</h2>
-        <p class="services-subtitle">We provide the best services for our customers</p>
-        <div class="service-cards">
-            <div class="service-card">
-                <i class="fas fa-couch"></i>
-                <h3>Furniture Cleaning</h3>
-                <p>Expert cleaning for all types of furniture with eco-friendly solutions.</p>
-                <a href="services.html#furniture" class="service-link">Find out more <span>→</span></a>
-            </div>
-            <div class="service-card">
-                <i class="fas fa-tools"></i>
-                <h3>Maintenance</h3>
-                <p>Comprehensive maintenance for your property's upkeep and repairs.</p>
-                <a href="services.html#maintenance" class="service-link">Find out more <span>→</span></a>
-            </div>
-            <div class="service-card">
-                <i class="fas fa-leaf"></i>
-                <h3>Landscaping</h3>
-                <p>Sustainable landscaping to enhance your outdoor spaces.</p>
-                <a href="services.html#landscaping" class="service-link">Find out more <span>→</span></a>
-            </div>
-            <div class="service-card">
-                <i class="fas fa-broom"></i>
-                <h3>House Cleaning</h3>
-                <p>Thorough cleaning for a hygienic and comfortable home.</p>
-                <a href="services.html#house" class="service-link">Find out more <span>→</span></a>
-            </div>
-        </div>
-    </section>
-
-    <section class="testimonials">
-        <h2>User Testimonials</h2>
-        <div class="testimonial-cards">
-            <div class="testimonial-card">
-                <img src="./img/Banda.jpg" alt="Peter Banda" class="testimonial-image">
-                <div class="testimonial-content">
-                    <div class="rating">★★★★★</div>
-                    <h3>Peter Banda</h3>
-                    <p class="testimonial-title">Happy Client</p>
-                    <p class="testimonial-quote">“Transformed my home in Lusaka! Great value for Kwatcha spent.”</p>
+        <div class="container hero-grid">
+            <div class="hero-content">
+                <div class="hero-badge">
+                    <i class="fas fa-shield-alt"></i> Serving Ndola &amp; Beyond Since 2020
+                </div>
+                <h1 class="hero-title">Spotless Spaces, <span>Elevated Living</span></h1>
+                <p class="hero-subtitle">Transforming homes and commercial spaces across Zambia with expert cleaning, property maintenance, sustainable landscaping, and reliable house services.</p>
+                <div class="hero-actions">
+                    <a href="contact.html" class="btn btn-primary">Request a Free Quote <i class="fas fa-arrow-right"></i></a>
+                    <a href="services.html" class="btn btn-secondary">Explore Services</a>
+                </div>
+                <div class="hero-stats">
+                    <div class="stat-item">
+                        <h4>500+</h4>
+                        <p>Spaces Transformed</p>
+                    </div>
+                    <div class="stat-item">
+                        <h4>100%</h4>
+                        <p>Eco-Friendly</p>
+                    </div>
+                    <div class="stat-item">
+                        <h4>5.0 ★</h4>
+                        <p>Client Rating</p>
+                    </div>
                 </div>
             </div>
-            <div class="testimonial-card accent">
-                <img src="./img/Mumba.jpg" alt="Caleb Mumba" class="testimonial-image">
-                <div class="testimonial-content">
-                    <div class="rating">★★★★★</div>
-                    <h3>Caleb Mumba</h3>
-                    <p class="testimonial-title">Happy Client</p>
-                    <p class="testimonial-quote">“Exceptional service and attention to detail in Ndola!”</p>
-                </div>
-            </div>
-            <div class="testimonial-card">
-                <img src="./img/Siwale.jpg" alt="Zewelanji Siwale" class="testimonial-image">
-                <div class="testimonial-content">
-                    <div class="rating">★★★★★</div>
-                    <h3>Zewelanji Siwale</h3>
-                    <p class="testimonial-title">Happy Client</p>
-                    <p class="testimonial-quote">“Highly professional team, highly recommend their services!”</p>
+            <div class="hero-image-wrapper">
+                <img src="./img/Clean.jpg" alt="Iconic Cleaning Services Team">
+                <div class="hero-floating-card">
+                    <div class="floating-icon"><i class="fas fa-check"></i></div>
+                    <div>
+                        <strong style="display:block; color: var(--navy); font-size: 0.95rem;">Satisfaction Guaranteed</strong>
+                        <span style="font-size: 0.82rem; color: var(--slate-600);">Trusted by families &amp; businesses</span>
+                    </div>
                 </div>
             </div>
         </div>
     </section>
 
-    <section class="contact-cta">
-        <h2>Call Us</h2>
-        <p>Reach us at <a href="tel:+260971234567" class="contact-link">+260 97 123 4567</a></p>
-        <a href="contact.html" class="cta-btn">Contact Us Now</a>
+    <section class="section section-white">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-tag">What We Do</span>
+                <h2>Comprehensive Cleaning &amp; Property Care</h2>
+                <p>Tailored solutions delivered by vetted professionals using safe, eco-friendly products.</p>
+            </div>
+            <div class="grid-4">
+                <div class="card reveal">
+                    <div class="card-icon"><i class="fas fa-couch"></i></div>
+                    <h3>Furniture Cleaning</h3>
+                    <p>Deep upholstery and wood restoration using gentle, eco-friendly solutions that remove stains and allergens.</p>
+                    <a href="services.html#furniture" class="card-link">Learn more <i class="fas fa-arrow-right"></i></a>
+                </div>
+                <div class="card reveal">
+                    <div class="card-icon"><i class="fas fa-tools"></i></div>
+                    <h3>Maintenance</h3>
+                    <p>Reliable preventative upkeep and prompt repairs to keep your residential or commercial property in top shape.</p>
+                    <a href="services.html#maintenance" class="card-link">Learn more <i class="fas fa-arrow-right"></i></a>
+                </div>
+                <div class="card reveal">
+                    <div class="card-icon"><i class="fas fa-leaf"></i></div>
+                    <h3>Landscaping</h3>
+                    <p>Sustainable garden design, lawn care, and outdoor maintenance that elevate your property's curb appeal.</p>
+                    <a href="services.html#landscaping" class="card-link">Learn more <i class="fas fa-arrow-right"></i></a>
+                </div>
+                <div class="card reveal">
+                    <div class="card-icon"><i class="fas fa-broom"></i></div>
+                    <h3>House Cleaning</h3>
+                    <p>Thorough, detail-oriented residential cleaning scheduled around your lifestyle for a fresh, hygienic home.</p>
+                    <a href="services.html#house" class="card-link">Learn more <i class="fas fa-arrow-right"></i></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-tag">Client Stories</span>
+                <h2>Trusted Across Ndola &amp; Lusaka</h2>
+                <p>Hear from homeowners and businesses who rely on Iconic Cleaning Services LTD.</p>
+            </div>
+            <div class="grid-3">
+                <div class="testimonial-card reveal">
+                    <div class="testimonial-header">
+                        <img src="./img/Banda.jpg" alt="Peter Banda" class="testimonial-avatar">
+                        <div>
+                            <h3 style="font-size: 1.05rem;">Peter Banda</h3>
+                            <span style="font-size: 0.85rem; color: var(--slate-600);">Homeowner, Lusaka</span>
+                        </div>
+                    </div>
+                    <div class="rating">★★★★★</div>
+                    <p class="testimonial-quote">“Transformed my home in Lusaka! Great value for every Kwacha spent. The team was punctual and thorough.”</p>
+                </div>
+                <div class="testimonial-card reveal">
+                    <div class="testimonial-header">
+                        <img src="./img/Mumba.jpg" alt="Caleb Mumba" class="testimonial-avatar">
+                        <div>
+                            <h3 style="font-size: 1.05rem;">Caleb Mumba</h3>
+                            <span style="font-size: 0.85rem; color: var(--slate-600);">Client, Ndola</span>
+                        </div>
+                    </div>
+                    <div class="rating">★★★★★</div>
+                    <p class="testimonial-quote">“Exceptional service and attention to detail in Ndola! My furniture and floors look brand new.”</p>
+                </div>
+                <div class="testimonial-card reveal">
+                    <div class="testimonial-header">
+                        <img src="./img/Siwale.jpg" alt="Zewelanji Siwale" class="testimonial-avatar">
+                        <div>
+                            <h3 style="font-size: 1.05rem;">Zewelanji Siwale</h3>
+                            <span style="font-size: 0.85rem; color: var(--slate-600);">Verified Client</span>
+                        </div>
+                    </div>
+                    <div class="rating">★★★★★</div>
+                    <p class="testimonial-quote">“Highly professional team, transparent pricing, and outstanding results. I highly recommend their services!”</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section section-white" style="padding-top: 20px;">
+        <div class="container">
+            <div class="cta-banner reveal">
+                <h2>Ready for a Cleaner, Brighter Space?</h2>
+                <p>Call us directly on <a href="tel:+260971234567" style="color: #fff; text-decoration: underline;">+260 97 123 4567</a> or request a free, no-obligation quote online.</p>
+                <a href="contact.html" class="btn btn-secondary">Contact Us Now <i class="fas fa-arrow-right"></i></a>
+            </div>
+        </div>
     </section>
 
     <footer>
-        <p>© 2025 Iconic Cleaning Services LTD. Proudly serving Zambia.</p>
-        <div class="footer-links">
-            <a href="about.html">About</a> | <a href="services.html">Services</a> | <a href="gallery.html">Gallery</a> | <a href="contact.html">Contact</a>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <div class="logo" style="color: #fff;">
+                        <span class="logo-icon"><i class="fas fa-sparkles"></i></span>
+                        <span>Iconic Cleaning Services LTD</span>
+                    </div>
+                    <p>Transforming homes and commercial spaces across Zambia with trusted cleaning, maintenance, and landscaping since 2020.</p>
+                </div>
+                <div>
+                    <h4>Quick Links</h4>
+                    <ul class="footer-list">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="services.html">Services</a></li>
+                        <li><a href="gallery.html">Gallery</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4>Services</h4>
+                    <ul class="footer-list">
+                        <li><a href="services.html#furniture">Furniture Cleaning</a></li>
+                        <li><a href="services.html#maintenance">Property Maintenance</a></li>
+                        <li><a href="services.html#landscaping">Landscaping</a></li>
+                        <li><a href="services.html#house">House Cleaning</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4>Contact</h4>
+                    <ul class="footer-list">
+                        <li><i class="fas fa-map-marker-alt" style="margin-right:8px; color:#38bdf8;"></i> Ndola, Zambia</li>
+                        <li><i class="fas fa-phone" style="margin-right:8px; color:#38bdf8;"></i> <a href="tel:+260971234567">+260 97 123 4567</a></li>
+                        <li><i class="fas fa-envelope" style="margin-right:8px; color:#38bdf8;"></i> <a href="mailto:info@iconiccleaning.com">info@iconiccleaning.com</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                &copy; 2025 Iconic Cleaning Services LTD. Proudly serving Zambia.
+            </div>
         </div>
     </footer>
 
-    <a href="https://wa.me/260971234567" class="whatsapp-chat" target="_blank">
+    <a href="https://wa.me/260971234567" class="whatsapp-chat" target="_blank" aria-label="Chat on WhatsApp">
         <i class="fab fa-whatsapp"></i>
     </a>
 
-    <script src="script.js"></script>
+    <script src="./js/script.js"></script>
 </body>
 </html>

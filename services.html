@@ -4,74 +4,151 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="Explore the services offered by Iconic Cleaning Services LTD - Furniture Cleaning, Maintenance, Landscaping, and House Cleaning in Ndola, Zambia.">
-    <title>Services - Iconic Cleaning Services LTD</title>
+    <title>Services | Iconic Cleaning Services LTD</title>
     <link rel="stylesheet" href="./css/styles.css">
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
 </head>
 <body>
     <nav class="navbar">
-        <div class="logo">Iconic Cleaning Services LTD</div>
-        <ul class="nav-links">
-            <li><a href="index.html">Home</a></li>
-            <li><a href="about.html">About</a></li>
-            <li><a href="services.html">Services</a></li>
-            <li><a href="gallery.html">Gallery</a></li>
-            <li><a href="contact.html">Contact</a></li>
-        </ul>
-        <div class="burger">
-            <span></span>
-            <span></span>
-            <span></span>
+        <div class="nav-container">
+            <a href="index.html" class="logo">
+                <span class="logo-icon"><i class="fas fa-sparkles"></i></span>
+                <span>Iconic Cleaning</span>
+            </a>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="services.html" class="active">Services</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
+                <li><a href="contact.html" class="nav-cta">Get a Quote</a></li>
+            </ul>
+            <button class="burger" aria-label="Toggle navigation">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
         </div>
     </nav>
 
-    <section class="hero services-hero">
-        <div class="hero-content">
-            <h1 class="hero-title">Our Services</h1>
-            <p class="hero-subtitle">Comprehensive solutions to meet all your cleaning and maintenance needs.</p>
+    <section class="page-hero">
+        <div class="container">
+            <h1>Our Services</h1>
+            <p>Comprehensive, eco-friendly cleaning and property maintenance solutions tailored to your needs.</p>
         </div>
     </section>
 
-    <section class="services-content">
-        <div class="service-detail" id="furniture">
-            <i class="fas fa-couch"></i>
-            <h3>Furniture Cleaning</h3>
-            <p>Our furniture cleaning service uses eco-friendly products to restore and maintain the beauty of your upholstery and wooden pieces, ensuring a fresh and spotless environment.</p>
-        </div>
-        <div class="service-detail" id="maintenance">
-            <i class="fas fa-tools"></i>
-            <h3>Maintenance</h3>
-            <p>We offer regular and emergency maintenance services, including repairs and upkeep, to keep your property in optimal condition year-round.</p>
-        </div>
-        <div class="service-detail" id="landscaping">
-            <i class="fas fa-leaf"></i>
-            <h3>Landscaping</h3>
-            <p>Transform your outdoor spaces with our sustainable landscaping services, designed to enhance aesthetics and functionality for homes and businesses.</p>
-        </div>
-        <div class="service-detail" id="house">
-            <i class="fas fa-broom"></i>
-            <h3>House Cleaning</h3>
-            <p>Enjoy a hygienic and comfortable home with our thorough house cleaning, tailored to your schedule and specific needs.</p>
+    <section class="section">
+        <div class="container">
+            <div class="grid-2">
+                <div class="card reveal" id="furniture">
+                    <div class="card-icon"><i class="fas fa-couch"></i></div>
+                    <h3>Furniture Cleaning</h3>
+                    <p>Our furniture cleaning service uses eco-friendly products to restore and maintain the beauty of your upholstery and wooden pieces, ensuring a fresh and spotless environment.</p>
+                    <ul class="service-feature-list">
+                        <li><i class="fas fa-check-circle"></i> Deep fabric &amp; leather conditioning</li>
+                        <li><i class="fas fa-check-circle"></i> Safe stain &amp; odor removal</li>
+                        <li><i class="fas fa-check-circle"></i> Wood polishing &amp; protection</li>
+                    </ul>
+                    <a href="contact.html" class="card-link">Book Furniture Cleaning <i class="fas fa-arrow-right"></i></a>
+                </div>
+
+                <div class="card reveal" id="maintenance">
+                    <div class="card-icon"><i class="fas fa-tools"></i></div>
+                    <h3>Property Maintenance</h3>
+                    <p>We offer regular and emergency maintenance services, including repairs and general upkeep, to keep your residential or commercial property in optimal condition year-round.</p>
+                    <ul class="service-feature-list">
+                        <li><i class="fas fa-check-circle"></i> Scheduled preventative inspections</li>
+                        <li><i class="fas fa-check-circle"></i> Plumbing, electrical &amp; minor repairs</li>
+                        <li><i class="fas fa-check-circle"></i> Fast emergency response</li>
+                    </ul>
+                    <a href="contact.html" class="card-link">Book Maintenance <i class="fas fa-arrow-right"></i></a>
+                </div>
+
+                <div class="card reveal" id="landscaping">
+                    <div class="card-icon"><i class="fas fa-leaf"></i></div>
+                    <h3>Landscaping</h3>
+                    <p>Transform your outdoor spaces with our sustainable landscaping services, designed to enhance aesthetics and functionality for homes and businesses.</p>
+                    <ul class="service-feature-list">
+                        <li><i class="fas fa-check-circle"></i> Lawn mowing, edging &amp; garden care</li>
+                        <li><i class="fas fa-check-circle"></i> Hedge trimming &amp; tree pruning</li>
+                        <li><i class="fas fa-check-circle"></i> Outdoor cleanups &amp; seasonal planting</li>
+                    </ul>
+                    <a href="contact.html" class="card-link">Book Landscaping <i class="fas fa-arrow-right"></i></a>
+                </div>
+
+                <div class="card reveal" id="house">
+                    <div class="card-icon"><i class="fas fa-broom"></i></div>
+                    <h3>House Cleaning</h3>
+                    <p>Enjoy a hygienic and comfortable home with our thorough house cleaning, tailored to your schedule and specific household needs.</p>
+                    <ul class="service-feature-list">
+                        <li><i class="fas fa-check-circle"></i> Kitchen, bathroom &amp; bedroom sanitization</li>
+                        <li><i class="fas fa-check-circle"></i> Floor scrubbing, vacuuming &amp; dusting</li>
+                        <li><i class="fas fa-check-circle"></i> One-time deep cleans or recurring plans</li>
+                    </ul>
+                    <a href="contact.html" class="card-link">Book House Cleaning <i class="fas fa-arrow-right"></i></a>
+                </div>
+            </div>
         </div>
     </section>
 
-    <section class="contact-cta">
-        <h2>Get Started Today</h2>
-        <p><a href="contact.html" class="cta-btn">Contact Us Now</a></p>
+    <section class="section section-white" style="padding-top: 20px;">
+        <div class="container">
+            <div class="cta-banner reveal">
+                <h2>Need a Custom Package?</h2>
+                <p>Tell us about your property and we'll prepare a tailored quote within 24 hours.</p>
+                <a href="contact.html" class="btn btn-secondary">Get a Free Quote <i class="fas fa-arrow-right"></i></a>
+            </div>
+        </div>
     </section>
 
     <footer>
-        <p>© 2025 Iconic Cleaning Services LTD. Proudly serving Zambia.</p>
-        <div class="footer-links">
-            <a href="index.html">Home</a> | <a href="about.html">About</a> | <a href="services.html">Services</a> | <a href="gallery.html">Gallery</a> | <a href="contact.html">Contact</a>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <div class="logo" style="color: #fff;">
+                        <span class="logo-icon"><i class="fas fa-sparkles"></i></span>
+                        <span>Iconic Cleaning Services LTD</span>
+                    </div>
+                    <p>Transforming homes and commercial spaces across Zambia with trusted cleaning, maintenance, and landscaping since 2020.</p>
+                </div>
+                <div>
+                    <h4>Quick Links</h4>
+                    <ul class="footer-list">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="services.html">Services</a></li>
+                        <li><a href="gallery.html">Gallery</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4>Services</h4>
+                    <ul class="footer-list">
+                        <li><a href="services.html#furniture">Furniture Cleaning</a></li>
+                        <li><a href="services.html#maintenance">Property Maintenance</a></li>
+                        <li><a href="services.html#landscaping">Landscaping</a></li>
+                        <li><a href="services.html#house">House Cleaning</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4>Contact</h4>
+                    <ul class="footer-list">
+                        <li><i class="fas fa-map-marker-alt" style="margin-right:8px; color:#38bdf8;"></i> Ndola, Zambia</li>
+                        <li><i class="fas fa-phone" style="margin-right:8px; color:#38bdf8;"></i> <a href="tel:+260971234567">+260 97 123 4567</a></li>
+                        <li><i class="fas fa-envelope" style="margin-right:8px; color:#38bdf8;"></i> <a href="mailto:info@iconiccleaning.com">info@iconiccleaning.com</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                &copy; 2025 Iconic Cleaning Services LTD. Proudly serving Zambia.
+            </div>
         </div>
     </footer>
 
-    <a href="https://wa.me/260971234567" class="whatsapp-chat" target="_blank">
+    <a href="https://wa.me/260971234567" class="whatsapp-chat" target="_blank" aria-label="Chat on WhatsApp">
         <i class="fab fa-whatsapp"></i>
     </a>
 
-    <script src="script.js"></script>
+    <script src="./js/script.js"></script>
 </body>
 </html>
