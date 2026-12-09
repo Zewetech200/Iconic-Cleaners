@@ -98,20 +98,73 @@ document.addEventListener('DOMContentLoaded', () => {
         });
     }
 
-    // Form validation
-    document.querySelectorAll('form').forEach(form => {
-        form.addEventListener('submit', (e) => {
-            const name = form.querySelector('input[name="name"]')?.value.trim();
-            const email = form.querySelector('input[name="email"]')?.value.trim();
-            const message = form.querySelector('textarea[name="message"]')?.value.trim();
+    // Contact form submission via Vercel Function
+    const contactForm = document.getElementById('contact-form');
+    const formStatus = document.getElementById('form-status');
+
+    if (contactForm) {
+        contactForm.addEventListener('submit', async (e) => {
+            e.preventDefault();
+
+            const name = contactForm.querySelector('input[name="name"]')?.value.trim();
+            const email = contactForm.querySelector('input[name="email"]')?.value.trim();
+            const service = contactForm.querySelector('select[name="service"]')?.value;
+            const message = contactForm.querySelector('textarea[name="message"]')?.value.trim();
+            const submitBtn = contactForm.querySelector('button[type="submit"]');
 
             if (!name || !email || !message) {
-                e.preventDefault();
-                alert('Please fill in all required fields.');
-            } else if (!/^\S+@\S+\.\S+$/.test(email)) {
-                e.preventDefault();
-                alert('Please enter a valid email address.');
+                if (formStatus) {
+                    formStatus.style.color = '#dc2626';
+                    formStatus.textContent = 'Please fill in all required fields.';
+                }
+                return;
+            }
+
+            if (!/^\S+@\S+\.\S+$/.test(email)) {
+                if (formStatus) {
+                    formStatus.style.color = '#dc2626';
+                    formStatus.textContent = 'Please enter a valid email address.';
+                }
+                return;
+            }
+
+            if (submitBtn) {
+                submitBtn.disabled = true;
+                submitBtn.innerHTML = 'Sending... <i class="fas fa-spinner fa-spin"></i>';
+            }
+
+            try {
+                const res = await fetch('/api/contact', {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify({ name, email, service, message }),
+                });
+
+                const data = await res.json();
+
+                if (res.ok) {
+                    if (formStatus) {
+                        formStatus.style.color = '#16a34a';
+                        formStatus.textContent = data.message || 'Thank you! Your message has been sent.';
+                    }
+                    contactForm.reset();
+                } else {
+                    if (formStatus) {
+                        formStatus.style.color = '#dc2626';
+                        formStatus.textContent = data.error || 'Something went wrong. Please try again.';
+                    }
+                }
+            } catch {
+                if (formStatus) {
+                    formStatus.style.color = '#dc2626';
+                    formStatus.textContent = 'Network error. Please call us at +260 97 123 4567.';
+                }
+            } finally {
+                if (submitBtn) {
+                    submitBtn.disabled = false;
+                    submitBtn.innerHTML = 'Send Message <i class="fas fa-paper-plane"></i>';
+                }
             }
         });
-    });
+    }
 });
